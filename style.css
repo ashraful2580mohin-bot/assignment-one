@@ -1,0 +1,280 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.font-open-sans{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto; 
+}
+.btn{
+    background-color: #469165;
+    border: none;
+    padding: 12px 16px ;
+    border-radius: 4px;
+    font-size: 20px;
+    font-weight: 600;    
+    color: aliceblue;
+    cursor: pointer;
+}
+nav{
+    display: flex;
+    width: 95%;
+    max-width: 1360px;
+    margin: 0 auto;
+    padding-top: 24px;
+    align-items: center;    
+    /* background-color: #469165; */
+    justify-content: space-between;     
+}
+nav .menu{
+    text-align: center;
+}
+nav ul.menu{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 32px;    
+}
+nav .menu a{
+    font-size: 16px;
+    color: #000000;
+    text-decoration: none;
+}
+#banner{
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    text-align: center;
+    background-image: url(./B13-A01-Knowledge-Vault/assets/hero-bg.png);
+    background-position: center;
+    background-repeat: no-repeat;    
+}
+#banner .main-box{
+    width: 95%;
+    max-width: 1360px;
+    margin: 0 auto;    
+}
+#banner .sml-tittle button{
+    background-color: #FFFFFF;
+    border: none;
+    padding: 8px 12px 8px 12px;
+    border-radius: 1000px;
+    font-size: 20px;
+    font-weight: 500;    
+    color: #469165;
+    cursor: pointer;
+    margin-top: 154px;
+}
+.big-tittle h1{
+    font-size: 72px;
+    text-align: center;
+    font-weight: 700;
+    color: #30B868;
+}
+.color-white{
+    color: white;
+}
+.big-tittle p{    
+    line-height: 34px;
+    font-size: 18px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 1);
+    padding: 13px 220px; 
+}
+.main-box .btn-grp{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 154px;             
+}
+ .btn-grp .box-btn{    
+   background-color: #469165;
+    border: none;
+    padding: 12px 16px ;
+    border-radius: 4px;
+    font-size: 20px;
+    font-weight: 600;    
+    color: aliceblue;
+    cursor: pointer;
+}
+ .btn-grp .box-btn2{    
+   background-color: transparent;
+    border: 1px white solid;
+    padding: 12px 16px ;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;    
+    color: aliceblue;
+    cursor: pointer;    
+}
+.note-heading h2{
+    font-size: 47px;
+    max-width: 827px;
+    text-align: center;
+    margin: 0 auto;
+}
+.note-heading p{
+    font-size: 16px;
+    line-height: 20px;    
+    text-align: center;    
+    color: #627382;
+    padding: 16px;
+}
+.box-container{
+    width: 95%;
+    max-width: 1380px;
+    margin: 0 auto;
+    display: flex;
+    gap: 24px;
+    margin-top: 44px;        
+}
+.box-container .box-eli{
+    text-align: center;
+    box-shadow: 0 5px 10px 0 #0000004b ;
+    padding: 30px;
+    max-width: 322px;
+    justify-content: center;
+}
+.box-container .box-eli img{
+    background-color: red;
+    border-radius: 50%;
+    padding: 13px;
+    margin-top: 69px;    
+}
+.box-container .box-eli h2{
+    color: #001931;
+    font-size: 24px;
+    font-weight: 600px;
+    margin-top: 16px;
+}
+.box-container .box-eli p{
+    margin-top: 16px;
+    color: #627382;
+    line-height: 20px;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 69px;
+}
+#brain{
+    width: 95%;
+    max-width: 1360px;
+    margin: 0 auto;
+    /* background-color: #30B868; */
+    margin-top: 120px; 
+    display: flex; 
+    justify-content: space-around;
+}
+#brain .brain-text{
+    margin: 102px 60px;  
+}
+#brain .brain-text h3{
+    font-size: 24px;
+    font-weight: 100px;
+    color: #30B868;
+}
+#brain .brain-text h1{
+    font-size: 48px;
+    font-weight: 700;
+    font-style: bold;
+    margin-top: 16px;
+    color: #001931;
+}
+#brain .brain-text p{
+    font: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #627382;
+    margin-top: 16px;
+    margin-bottom: 25px;    
+}
+#brain .brain-text .items{
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    gap: 8px;    
+}
+.brain-text .items img{
+    width: 25px;     
+    height: auto;
+    object-fit: cover;    
+}
+.brain-text .items{
+    font-size: 16px;
+    font-style: bold;
+    font-weight: 600;    
+}
+#challenge{
+    height: 384px;
+    width: 1360px;
+    margin: 0 auto;
+    background-color: #f7f8f2;
+    margin-top: 120px;
+    padding: 80px 40px;
+    
+}
+#challenge .clg{
+    width: 95%;
+    max-width: 1360px;
+    margin: 0 auto;
+    text-align: center;
+    
+}
+#challenge .clg h1{
+    font-size: 40px;
+    font-weight: 700;
+}
+#challenge .clg p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #627382;
+    margin-top: 16px;
+}
+#challenge button{
+    background-color: #469165;
+    border: none;
+    padding: 12px 16px ;
+    border-radius: 4px;
+    font-size: 20px;
+    font-weight: 600;    
+    color: aliceblue;
+    cursor: pointer;
+    margin-top: 24px;
+}
+footer{
+    /* display: flex; */
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding-top: 24px;
+    align-items: center;
+    justify-content: space-between; 
+    height: 340px;   
+    background-color: #001931;    
+}
+#footer-head{    
+    padding-top: 120px;
+    width: 95%;
+    max-width:1360px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;    
+}
+#footer-head .social-link{
+    color: #FFFFFF;
+    margin-bottom: 16px;
+}
+#footer-head .icons{
+    display: flex;    
+}
+#footer-head .icons i{
+    font-size: 16px
+}
+footer p{
+    text-align: center;
+  padding: 15px 0;
+  /* background: #f5f5f5; */
+  font-size: 14px;
+  color: #FAFAFA;
+  margin-top: 50px;  
+}
